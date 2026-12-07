@@ -1,0 +1,1 @@
+Robot automatycznie pobiera informacje o zmianach inżynierskich z wewnętrznego systemu firmowego, a następnie sprawdza, czy zostały one wdrożone na pojazdach produkowanych w bieżącym dniu. Weryfikacja odbywa się na podstawie kodu opcji zakodowanej części, co pozwala zautomatyzować kontrolę zgodności konfiguracji pojazdów z wprowadzonymi zmianami.
